@@ -19,6 +19,15 @@ MSBuild 4.7
 "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\"
 ```
 
+#### Environment Variables
+```
+VSINSTALLDIR
+VisualStudioVersion
+ProgramFiles(x86)
+FrameworkDIR32
+FrameworkVersion32
+```
+
 ### References
 - [Path to MSBuild](https://stackoverflow.com/questions/328017/path-to-msbuild)
 - [Microsoft.Build.Runtime](https://www.nuget.org/packages/Microsoft.Build.Runtime/)
