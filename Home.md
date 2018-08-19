@@ -1,5 +1,5 @@
 Tools:
 - Version Increment
   - KTools.VersionIncrement
-- ZIP Release
+- Zip Release
   - KTools.ZipRelease
