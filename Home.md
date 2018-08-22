@@ -1,4 +1,4 @@
-Tools:
+Logical Names:
 - Version 1up
 - Zip Release
 - NuGet Packup
