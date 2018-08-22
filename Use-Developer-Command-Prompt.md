@@ -1,5 +1,5 @@
-The following commands in cmd work.
-The following .bat file does not work.
+The following commands in cmd work.  
+But the following .bat file does not work.
 ```cli:build.bat
 "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\Common7\Tools\VsDevCmd.bat"
 
