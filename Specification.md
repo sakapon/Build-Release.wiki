@@ -1,3 +1,12 @@
+## For .NET Framework
+### Version 1up
+動作
+- フォルダー内のすべての AssemblyInfo.cs が対象
+
+### Zip Release
+前提条件
+- フォルダー内にプロジェクト ファイルは 1 つだけ
+
 ## For .NET Core
 ### Version 1up
 前提条件
