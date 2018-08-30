@@ -2,6 +2,7 @@
 ### Version 1up
 動作
 - フォルダー内のすべての AssemblyInfo.cs が対象
+  - ソリューション上 `$(SolutionDir)` でも可能
 
 ### Zip Release
 前提条件
@@ -14,6 +15,7 @@
 
 動作
 - フォルダー内のすべてのプロジェクト ファイルが対象
+  - ソリューション上 `$(SolutionDir)` でも可能
 - `<Version>` などが存在ない場合は更新されない
 
 ### Zip Release
