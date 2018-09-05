@@ -4,6 +4,13 @@ dotnet clean -c Release
 dotnet publish -c Release -f netcoreapp2.0 -o bin\publish\netcoreapp2.0
 ```
 
+## How to create a NuGet package
+```
+dotnet clean -c Release
+dotnet build -c Release --no-incremental
+dotnet pack -c Release -o pkg
+```
+
 ## Error Check
 
 ```
