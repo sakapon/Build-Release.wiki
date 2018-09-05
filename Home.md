@@ -4,10 +4,10 @@ Logical Names:
 - NuGet Packup
 
 Physical Names:
-- Net
+- For .NET Framework
   - KTools.Version1up.ps1
   - KTools.ZipRelease.ps1
-- NetCore
+- For .NET Core
   - KTools.Version1up.NetCore.ps1
   - KTools.ZipRelease.NetCore.ps1
   - KTools.NuGetPackup.NetCore.ps1
