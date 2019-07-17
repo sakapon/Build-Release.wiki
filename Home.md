@@ -1,10 +1,12 @@
 Logical Names:
+- Initial Set
 - Version 1up
 - Zip Release
 - NuGet Packup
 
 Physical Names:
 - For .NET Framework
+  - KTools.InitialSet.ps1
   - KTools.Version1up.ps1
   - KTools.ZipRelease.ps1
 - For .NET Core
