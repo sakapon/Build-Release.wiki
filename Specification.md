@@ -1,4 +1,9 @@
 ## For .NET Framework
+### Initial Set
+動作
+- フォルダー内のすべての AssemblyInfo.cs が対象
+  - ソリューション上 `$(SolutionDir)` でも可能
+
 ### Version 1up
 動作
 - フォルダー内のすべての AssemblyInfo.cs が対象
