@@ -1,3 +1,10 @@
+#### Visual Studio 2019
+MSBuild 16.0
+```
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\MSBuild\Current\Bin\"
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\MSBuild\Current\Bin\amd64\"
+```
+
 #### Visual Studio 2017
 MSBuild 15.5
 ```
