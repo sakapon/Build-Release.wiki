@@ -26,6 +26,12 @@ MSBuild 4.7
 "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\"
 ```
 
+MSBuild 3.5
+```
+"C:\Windows\Microsoft.NET\Framework\v3.5\"
+"C:\Windows\Microsoft.NET\Framework64\v3.5\"
+```
+
 #### Environment Variables
 ```
 VSINSTALLDIR
