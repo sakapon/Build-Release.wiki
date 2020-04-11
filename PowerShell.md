@@ -11,6 +11,11 @@ dotnet build -c Release --no-incremental
 dotnet pack -c Release -o pkg
 ```
 
+## How to execute a .ps1 file on command line
+```
+powershell.exe -ExecutionPolicy Unrestricted "C:\scripts_folder\xxx.ps1"
+```
+
 ## Error Check
 
 ```
