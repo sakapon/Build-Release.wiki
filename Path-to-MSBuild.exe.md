@@ -1,12 +1,12 @@
 #### Visual Studio 2019
-MSBuild 16.1
+MSBuild 16.x
 ```
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\MSBuild\Current\Bin\"
 "C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\MSBuild\Current\Bin\amd64\"
 ```
 
 #### Visual Studio 2017
-MSBuild 15.5
+MSBuild 15.x
 ```
 "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\MSBuild\15.0\Bin\"
 "C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\MSBuild\15.0\Bin\amd64\"
@@ -20,7 +20,7 @@ MSBuild 14.0
 ```
 
 #### .NET Framework
-MSBuild 4.7
+MSBuild 4.x
 ```
 "C:\Windows\Microsoft.NET\Framework\v4.0.30319\"
 "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\"
