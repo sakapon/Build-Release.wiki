@@ -1,4 +1,4 @@
-Try the following code:
+Try code such as the following:
 ```c#
 var assembly = Assembly.GetAssembly(typeof(Class1));
 ```
