@@ -19,4 +19,4 @@ var assembly = Assembly.GetAssembly(typeof(Class1));
     <FileVersion>3.2.3</FileVersion>
 ```
 
-Specify only `<Version>` on .NET Core format.
+Specify only `<Version>` on .NET Core project format.
