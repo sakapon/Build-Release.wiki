@@ -6,9 +6,9 @@ var assembly = Assembly.GetAssembly(typeof(Class1));
 ## .NET Framework
 ### AssemblyInfo.cs
 ```c#
-[assembly: AssemblyVersion("1.2.3.0")]
-[assembly: AssemblyFileVersion("2.2.3")]
-[assembly: AssemblyInformationalVersion("3.2.3-beta")]
+[assembly: AssemblyInformationalVersion("1.2.3-beta")]
+[assembly: AssemblyVersion("2.2.3.0")]
+[assembly: AssemblyFileVersion("3.2.3")]
 ```
 
 ## .NET Core
