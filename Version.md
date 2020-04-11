@@ -1,3 +1,8 @@
+Try the following code:
+```c#
+var assembly = Assembly.GetAssembly(typeof(Class1));
+```
+
 ## .NET Framework
 ### AssemblyInfo.cs
 ```c#
