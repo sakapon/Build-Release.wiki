@@ -32,6 +32,12 @@ MSBuild 3.5
 "C:\Windows\Microsoft.NET\Framework64\v3.5\"
 ```
 
+MSBuild 2.0
+```
+"C:\Windows\Microsoft.NET\Framework\v2.0.50727\"
+"C:\Windows\Microsoft.NET\Framework64\v2.0.50727\"
+```
+
 #### Environment Variables
 ```
 VSINSTALLDIR
