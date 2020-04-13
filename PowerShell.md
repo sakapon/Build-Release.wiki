@@ -25,6 +25,14 @@ powershell.exe -ExecutionPolicy Unrestricted "C:\scripts_folder\xxx.ps1"
 '@
 ```
 
+or
+```
+# Embeds variables.
+﻿$source = @"
+  $filePath
+"@
+```
+
 ## Error Check
 ```
 if ($LASTEXITCODE -ne 0) { exit 100 }
