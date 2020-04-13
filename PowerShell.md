@@ -19,8 +19,13 @@ dotnet pack -c Release -o pkg
 powershell.exe -ExecutionPolicy Unrestricted "C:\scripts_folder\xxx.ps1"
 ```
 
-## Error Check
+## Here Document
+```
+﻿$source = @'
+'@
+```
 
+## Error Check
 ```
 if ($LASTEXITCODE -ne 0) { exit 100 }
 ```
