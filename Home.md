@@ -10,6 +10,7 @@ Physical Names:
   - KTools.Version1up.ps1
   - KTools.ZipRelease.ps1
 - For .NET Core
+  - KTools.InitialSet.NetCore.ps1
   - KTools.Version1up.NetCore.ps1
   - KTools.ZipRelease.NetCore.ps1
   - KTools.NuGetPackup.NetCore.ps1
