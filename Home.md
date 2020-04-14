@@ -15,5 +15,8 @@ Physical Names:
   - KTools.ZipRelease.NetCore.ps1
   - KTools.NuGetPackup.NetCore.ps1
 
-## My Blog
+## References
 - [ビルドして ZIP にする PowerShell スクリプト](https://sakapon.wordpress.com/2018/02/06/zip-release/)
+- [ビルド用のスクリプトを Visual Studio の外部ツールに登録する](https://sakapon.wordpress.com/2018/08/20/external-tools-build/)
+- [.NET Core 向けビルド スクリプト](https://sakapon.wordpress.com/2018/09/01/build-release-netcore/)
+- [Project Settings (.NET Core Project Format)](https://github.com/sakapon/Documents/blob/master/Development/Project-Settings-NetCore.md)
