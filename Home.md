@@ -14,3 +14,6 @@ Physical Names:
   - KTools.Version1up.NetCore.ps1
   - KTools.ZipRelease.NetCore.ps1
   - KTools.NuGetPackup.NetCore.ps1
+
+## My Blog
+- [ビルドして ZIP にする PowerShell スクリプト](https://sakapon.wordpress.com/2018/02/06/zip-release/)
